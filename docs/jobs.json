@@ -1,8 +1,24 @@
 {
-  "lastUpdated": "2026-12-03T06:49:05.181Z",
+  "lastUpdated": "2026-12-04T07:41:13.466Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
+    {
+      "title": "Data Analyst / Data Science Intern",
+      "company": "Pagaar India",
+      "location": "Vadgaon, IN",
+      "summary": "Employer is actively reviewing applications today. Shortlisted candidates receive direct callbacks within 24 hours.\n\nImmediate Joiners Preferred\n\nPosted 22/11/2026\n\nData Analyst Intern Data Science Intern Data Analytics Python Programming SQL Power BI Tableau\n\nJob Description\n\nJob Title Data Analyst",
+      "link": "https://www.jobleads.com/in/job/data-analyst-data-science-intern--wadgaon--e7c3d69a59d9f0b37c4fd3c16359f1dab",
+      "postedAt": "2026-12-04T07:41:13.427Z",
+      "source": "naukri",
+      "matchScore": 10,
+      "matchedSkills": [
+        "sql",
+        "power bi",
+        "tableau",
+        "python"
+      ]
+    },
     {
       "title": "Data Analyst Internship (SQL, Power BI, Tableau & Excel)",
       "company": "Delta Mind Research",
@@ -96,22 +112,6 @@
       "matchedSkills": [
         "sql",
         "power bi",
-        "excel",
-        "tableau"
-      ]
-    },
-    {
-      "title": "Data Analyst Internship",
-      "company": "The SmartBridge",
-      "location": "Noida, IN",
-      "summary": "Job Position: Data Analyst Intern\n\nWe are seeking a highly motivated Data Analytics Intern to join our growing team. The ideal candidate should have strong knowledge of Excel, MS Office, SQL, and data visualization, as well as experience with tools like Tableau, PowerBI, or Maven. In this role, you ",
-      "link": "https://bebee.com/in/jobs/data-analyst-internship-the-smartbridge-noida-uttar-pradesh--t7xk-783199949",
-      "postedAt": "2026-07-31T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 10,
-      "matchedSkills": [
-        "sql",
-        "powerbi",
         "excel",
         "tableau"
       ]
@@ -940,6 +940,19 @@
       "matchedSkills": []
     },
     {
+      "title": "Remote SQL Developer & Data Analyst for Healthcare",
+      "company": "Veterans EZ Info Inc",
+      "location": "Remote",
+      "summary": "VetsEZ in the United States is seeking a SQL Developer / Data Analyst for a 100% remote role supporting a large federal healthcare modernization project. The role requires developing SQL queries, performing data analysis, creating BI reports, and monitoring data quality across healthcare datasets us",
+      "link": "https://www.jobleads.com/us/job/remote-sql-developer-data-analyst-for-healthcare--austin--e398939803f5bb80c1ab96ea7b2d4007b",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 6,
+      "matchedSkills": [
+        "sql"
+      ]
+    },
+    {
       "title": "DLN Consulting Group: Data Analyst-Part Time",
       "company": "Hire Developers",
       "location": "Remote",
@@ -1737,6 +1750,17 @@
       "matchedSkills": [
         "power bi"
       ]
+    },
+    {
+      "title": "Data Analyst – Private Lessons & Tutoring",
+      "company": "FindTutors",
+      "location": "Remote",
+      "summary": "Do you have experience as a Data Analyst and work with data on a daily basis?\n\nAt FindTutors, we are looking for professionals who would like to share their skills by offering private lessons and personalised tutoring to students and professionals.\n\nThe role involves supporting people who want to im",
+      "link": "https://www.jobleads.com/us/job/data-analyst-private-lessons-tutoring--united-states--ecef8f27e38c468795b63a0c545fcaeb0",
+      "postedAt": "2026-11-29T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 5,
+      "matchedSkills": []
     },
     {
       "title": "Remote Data Analyst",
@@ -2819,17 +2843,6 @@
       "matchedSkills": []
     },
     {
-      "title": "Data Analyst Supporting the FBI",
-      "company": "FSA",
-      "location": "Washington, US",
-      "summary": "Be a part of the nationwide law enforcement initiative that removes the tools of crime from criminal organizations, depriving wrongdoers of proceeds from their crime and impacting the infrastructure of criminal enterprises.\n\nEnProVera, owned and operated by government veterans with extensive backgro",
-      "link": "https://www.linkedin.com/jobs/view/data-analyst-supporting-the-fbi-at-fsa-4445540794",
-      "postedAt": "2026-08-01T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 5,
-      "matchedSkills": []
-    },
-    {
       "title": "Senior Program Data Analyst — Remote & Dashboards",
       "company": "Leidos",
       "location": "Remote",
@@ -3524,17 +3537,6 @@
       ]
     },
     {
-      "title": "Data Analytics Trainer",
-      "company": "SkilloVilla",
-      "location": "Jaipur, IN",
-      "summary": "We're Hiring | Data Analytics Trainer | Jaipur, Rajasthan\n\nPassionate about Data Analytics and mentoring aspiring professionals Join SkilloVilla as a Data Analytics Trainer and help shape the next generation of data analysts through hands-on learning and real-world projects.\n\nLocation: Jaipur, Rajas",
-      "link": "https://www.shine.com/jobs/data-analytics-trainer/skillovilla/19358056",
-      "postedAt": "2026-08-01T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 3,
-      "matchedSkills": []
-    },
-    {
       "title": "Data Analytics & Business Intelligence Intern",
       "company": "HSBC India",
       "location": "India",
@@ -3544,6 +3546,19 @@
       "source": "naukri",
       "matchScore": 2,
       "matchedSkills": []
+    },
+    {
+      "title": "Remote BI Visualization Specialist - Power BI & Dashboards",
+      "company": "Constellation Inc",
+      "location": "Remote",
+      "summary": "Constellation Inc. is seeking a Power BI Developer to join our Homeland Security Team with a remote work option. The role focuses on designing, building, and maintaining dashboards that merge operational and financial data to deliver actionable insights for stakeholders.\n\nThe ideal candidate has 4+ ",
+      "link": "https://www.jobleads.com/us/job/remote-bi-visualization-specialist-power-bi-dashboards--united-states--ea2d7915b2f6a9a8d2051e919501ed127",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 2,
+      "matchedSkills": [
+        "power bi"
+      ]
     },
     {
       "title": "Data Analytics & Business Intelligence Intern",
@@ -6114,17 +6129,6 @@
       "summary": "POSITION TITLE:-Data Analytics/ Data science Trainer\n\nLOCATION:-Dadar,andheri,Thane,Borivali\n\nREPORTING TO:-Branch manager\n\nWorking days and shift:-6 days , week off- Saturday\nShift Timing 9 AM to 7 PM OR\n\n11 AM TO 9 PM\n\nKEY RESPONSIBILITIES:\n\nDeliver technical training in classes as well as work on",
       "link": "https://www.shine.com/jobs/data-analyst-trainer-data-science-trainer-mumbai/nettech-india/19379365",
       "postedAt": "2026-08-02T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Remote Sr. Data Analyst  Finance",
-      "company": "vmysmartpros",
-      "location": "India",
-      "summary": "Note: The job is a remote job and is open to candidates in USA. Consensus Cloud Solutions is a leading digital cloud fax and interoperability solutions organization focused on connecting healthcare providers and technology innovators. They are seeking a Senior Data Analyst to support the finance tea",
-      "link": "https://www.shine.com/jobs/remote-sr-data-analyst-finance/vmysmartpros/19362664",
-      "postedAt": "2026-08-01T00:00:00.000Z",
       "source": "naukri",
       "matchScore": 1,
       "matchedSkills": []
