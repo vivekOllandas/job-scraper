@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T20:36:46.936Z",
+  "lastUpdated": "2026-12-05T07:08:17.945Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
@@ -92,22 +92,6 @@
       "link": "https://bebee.com/in/jobs/data-analyst-tableau-power-bi-sql-drave-digitals-recruitment-services-pune-division--talent-638649215591648480",
       "postedAt": "2026-09-26T00:00:00.000Z",
       "source": "naukri",
-      "matchScore": 10,
-      "matchedSkills": [
-        "sql",
-        "power bi",
-        "excel",
-        "tableau"
-      ]
-    },
-    {
-      "title": "Data Analyst – SQL, Excel, Tableau/Power BI, with Salesforce",
-      "company": "vmysmartpros",
-      "location": "Remote",
-      "summary": "The Data Insight Analyst is responsible for acquiring, managing and analyzing data that will be presented to internal teams, clients and partners.\n\nDUTIES AND RESPONSIBILITIES:\n• Developing reports and analytics using data from data warehouse and Salesforce using Excel, SQL, Tableau, and other repor",
-      "link": "https://www.mysmartpros.com/tuition/job/data-analyst-sql-excel-tableau-power-bi-with-salesforce-97106e61/",
-      "postedAt": "2026-08-02T23:00:00.000Z",
-      "source": "indeed",
       "matchScore": 10,
       "matchedSkills": [
         "sql",
@@ -1755,6 +1739,17 @@
       "matchedSkills": []
     },
     {
+      "title": "Data Analyst - Remote (Local to AZ only with in-person interview)",
+      "company": "HireLane",
+      "location": "Remote",
+      "summary": "Dice is the leading career destination for tech experts at every stage of their careers. Our client, MSYS Inc., is seeking the following. Apply via Dice today! Title: Data Analyst - Remote (Local to AZ only with in-person interview) Location: Remote Length :Long term Restriction: w2 or c2c Descripti",
+      "link": "https://dailyjobs.30n.lovestoblog.com/job/data-analyst-remote-local-to-az-only-with-in-person-interview-2/",
+      "postedAt": "2026-12-05T07:08:16.442Z",
+      "source": "indeed",
+      "matchScore": 5,
+      "matchedSkills": []
+    },
+    {
       "title": "Business Analyst / Data Analyst & Data Science",
       "company": "Zytrex Technology",
       "location": "Pune, IN",
@@ -2855,17 +2850,6 @@
         "tableau",
         "python"
       ]
-    },
-    {
-      "title": "Data Analyst Training Program",
-      "company": "SPHEDX GLOBAL LIMITED",
-      "location": "Ajmer, IN",
-      "summary": "Data Analyst Training Program The SPHDEX Data Analyst Training Program is a career-focused professional training program designed to help students and working professionals build strong analytical and technical skills required in today’s data-driven industry. Programme promise Expert guidance from e",
-      "link": "https://bebee.com/in/jobs/data-analyst-training-program-sphedx-global-limited-ajmer--fj-2292975404",
-      "postedAt": "2026-08-03T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 5,
-      "matchedSkills": []
     },
     {
       "title": "Senior Program Data Analyst — Remote & Dashboards",
@@ -4955,6 +4939,21 @@
       "source": "naukri",
       "matchScore": 2,
       "matchedSkills": [
+        "excel"
+      ]
+    },
+    {
+      "title": "12490-Senior Data Engineer- PBI Developer PBI + Excel (Hybrid)",
+      "company": "ObjectWin Technology India Pvt. Ltd",
+      "location": "India",
+      "summary": "Job Description\n\nTechno functional role. Specific contribution expected from the role:\n\nPower BI Developer with strong expertise in Power BI, DAX, Power Query, SQL, data modeling, Power BI Service, RLS, Dataflows, dashboard development, performance optimization, and semantic layer design.\n\nDrive ent",
+      "link": "https://in.talent.com/view?id=648258239206397541",
+      "postedAt": "2026-12-05T07:08:15.994Z",
+      "source": "naukri",
+      "matchScore": 1,
+      "matchedSkills": [
+        "sql",
+        "power bi",
         "excel"
       ]
     },
