@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T20:14:31.846Z",
+  "lastUpdated": "2026-12-07T07:31:15.515Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
@@ -667,6 +667,20 @@
       ]
     },
     {
+      "title": "Remote Data Analyst - ML & Visualization (Tableau/Power BI)",
+      "company": "Zantech",
+      "location": "Remote",
+      "summary": "Zantech seeks a Data Analyst to support the 88th RD Area of Operations with data analysis, statistics, and ML support in a remote role with 5–20% travel. The analyst will build data models, develop visualizations, and deliver insights to enhance readiness while coordinating with the on-site Fort McC",
+      "link": "https://www.jobleads.com/us/job/remote-data-analyst-ml-visualization-tableau-power-bi--oklahoma-city--e617ef72c06cba9df98967a73305c166f",
+      "postedAt": "2026-12-07T07:31:13.610Z",
+      "source": "indeed",
+      "matchScore": 7,
+      "matchedSkills": [
+        "power bi",
+        "tableau"
+      ]
+    },
+    {
       "title": "Remote SQL Developer & Data Analyst - Healthcare",
       "company": "VetsEZ",
       "location": "Remote",
@@ -913,6 +927,17 @@
       "matchedSkills": [
         "python"
       ]
+    },
+    {
+      "title": "Internal Audit Data Analyst",
+      "company": "TIAA",
+      "location": "India",
+      "summary": "The Internal Audit Data Analyst will focus on driving analytic efforts in support of internal audits, advisories, issues validation, developing data and technology capabilities such as continuous monitoring, automation, advanced analytics such as Machine learning, NLP, and AI. The individual will al",
+      "link": "https://olibr.com/jobs/internal-audit-data-analyst-tiaa-558a9",
+      "postedAt": "2026-12-07T07:31:13.174Z",
+      "source": "naukri",
+      "matchScore": 6,
+      "matchedSkills": []
     },
     {
       "title": "Data Analyst (Platform Insights & Growth Analytics) Entry Level",
@@ -1725,33 +1750,48 @@
       "matchedSkills": []
     },
     {
-      "title": "Data Analyst (power Bi, Web Scraping)- D2c Ecommerce",
-      "company": "Glan Management Consultancy",
-      "location": "Gurugram, IN",
-      "summary": "Job Title Data Analyst - D2C eCommerce Location Gurgaon Haryana Experience 3 Years Mandatory experience in D2C eCommerce industry About the Role We are looking for an experienced Data Analyst with a strong background in the Direct-to-Consumer D2C eCommerce industry The ideal candidate will have prov",
-      "link": "https://bebee.com/in/jobs/data-analyst-power-bi-web-scraping-d2c-ecommerce-glan-management-consultancy-gurgaon-haryana--jobted-cb467bdbed26d414a5cf960df53e19e2",
-      "postedAt": "2026-08-06T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 6,
-      "matchedSkills": [
-        "power bi"
-      ]
+      "title": "Sales Data Analyst",
+      "company": "World S Finest Chocolate",
+      "location": "Remote",
+      "summary": "REQUIRED: Nielsen/Circana (IRI) Experience\n\nPosition Overview\n\nWorld’s Finest Chocolate is seeking a Sales Data Analyst to support our North American retail sales organization. This high-visibility role partners with national account teams (Walmart, Target, Costco, Kroger, etc.) to transform raw sal",
+      "link": "https://www.jobleads.com/us/job/sales-data-analyst--chicago--e45cfcace87d5c0b845cdc66b6fec2edd",
+      "postedAt": "2026-12-07T07:31:13.610Z",
+      "source": "indeed",
+      "matchScore": 5,
+      "matchedSkills": []
     },
     {
-      "title": "[Remote] Data Insight Analyst -SQL, Excel, Tableau/Power BI, Salesforce Hiring ASAP",
-      "company": "Microsoft Excel",
+      "title": "Remote Data & Reporting Analyst — Insights & Dashboards",
+      "company": "Jobgether",
       "location": "Remote",
-      "summary": "Note: The job is a remote job and is open to candidates in USA. AssistRx develops technology-enabled patient access and support solutions for the specialty pharmaceutical industry. In this role, you will help turn complex data into clear, actionable insights that support internal teams, clients, and",
-      "link": "https://anchormust.lovestoblog.com/remote-jobs/remote-data-insight-analyst-sql-excel-tableaupower-bi-salesforce-hiring-asap",
-      "postedAt": "2026-08-06T00:00:00.000Z",
+      "summary": "Jobgether is seeking a data analyst to transform large datasets into insights that guide strategic decisions. You will build dashboards and reports, ensuring data quality and timely delivery for stakeholders.\n\nResponsibilities include collecting and cleaning data from multiple sources, automating re",
+      "link": "https://www.jobleads.com/us/job/remote-data-reporting-analyst-insights-dashboards--united-states--e23fa2301adf62410a2f29385071d2d41",
+      "postedAt": "2026-12-07T07:31:13.610Z",
       "source": "indeed",
-      "matchScore": 6,
-      "matchedSkills": [
-        "sql",
-        "power bi",
-        "excel",
-        "tableau"
-      ]
+      "matchScore": 5,
+      "matchedSkills": []
+    },
+    {
+      "title": "Remote Automotive Data Analyst",
+      "company": "Placements24",
+      "location": "Remote",
+      "summary": "About the Role\n\nA leading automotive research firm is seeking a proactive Remote Automotive Data Analyst to join their distributed team. You will analyze vast datasets related to vehicle performance, market trends, and consumer behavior to generate actionable insights. This role is fully remote, all",
+      "link": "https://www.jobleads.com/us/job/remote-automotive-data-analyst--united-states--e9816782127572873c12b0629cc18af3d",
+      "postedAt": "2026-12-07T07:31:13.610Z",
+      "source": "indeed",
+      "matchScore": 5,
+      "matchedSkills": []
+    },
+    {
+      "title": "Data Analyst- Finance",
+      "company": "Paytm",
+      "location": "Bengaluru, IN",
+      "summary": "About Paytm\n\nPaytm is India's leading mobile payments and financial services distribution company. As a pioneer of the mobile QR payments revolution in India, Paytm builds technologies that help small businesses with payments and commerce. Our mission is to serve half a billion Indians and bring the",
+      "link": "https://builtin.com/job/data-analyst-finance/12769314",
+      "postedAt": "2026-12-07T07:31:13.174Z",
+      "source": "naukri",
+      "matchScore": 5,
+      "matchedSkills": []
     },
     {
       "title": "Remote AI Data Analyst | Turn Data Into Business Insights",
@@ -2818,48 +2858,18 @@
       "matchedSkills": []
     },
     {
-      "title": "Data Analyst Dashboard Specialist (Delhi)",
-      "company": "Align Technology",
-      "location": "New Delhi, IN",
-      "summary": "Description\n\nWe are seeking a Data Analyst Dashboard Specialist to join our team in India. The ideal candidate will have a solid background in data visualization and analysis, with a passion for transforming data into actionable insights through interactive dashboards.\n\nResponsibilities\n\n- Design an",
-      "link": "https://www.shine.com/jobs/data-analyst-dashboard-specialist-delhi/align-technology/19398782",
-      "postedAt": "2026-08-06T00:00:00.000Z",
+      "title": "Python Developer — Automation, Integrations & Power BI (Freshers / Entry Level)",
+      "company": "Bold Business",
+      "location": "Mumbai, IN",
+      "summary": "Key Responsibilities:\n• Work alongside engineering and product teams to build, test, and maintain high-quality software applications.\n• Develop clean, maintainable, and efficient code adhering to software engineering best practices and agile workflows.\n• Participate in feature design, bug fixes, uni",
+      "link": "https://freshersbridge.in/jobs/python-developer-automation-integrations-power-bi-bold-business",
+      "postedAt": "2026-12-07T07:31:13.174Z",
       "source": "naukri",
-      "matchScore": 5,
-      "matchedSkills": []
-    },
-    {
-      "title": "Data Analyst & Data Science Trainer",
-      "company": "Vihara Tech Las Pu",
-      "location": "Hyderabad, IN",
-      "summary": "Job Description:\nViharaTech is looking for an experienced and passionate Data Analytics & Data Science Trainer who can deliver high-quality, industry-oriented training programs for students and professionals. The trainer will be responsible for teaching Data Analytics, Data Science, Machine Learning",
-      "link": "https://www.shine.com/jobs/data-analyst-data-science-trainer/vihara-tech-las-pu/19407241",
-      "postedAt": "2026-08-06T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 5,
-      "matchedSkills": []
-    },
-    {
-      "title": "Data Analyst  Autonomous Driving",
-      "company": "QCraft AI",
-      "location": "India",
-      "summary": "About QCraft\n\nQCraft is a global leader in L2++ to L4 autonomous driving (AD) solutions, founded in Silicon Valley in 2019. Our technology powers autonomous vehicles across China, and we are now expanding globally .\n\nJoin us and be part of the autonomous driving revolution!\n\nPosition Overview\n\nAre y",
-      "link": "https://www.shine.com/jobs/data-analyst-autonomous-driving/qcraft-ai/19394930",
-      "postedAt": "2026-08-05T22:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 5,
-      "matchedSkills": []
-    },
-    {
-      "title": "Business Analyst (Data Analytics | Mobility | Payments)",
-      "company": "JobItUs",
-      "location": "Bengaluru, IN",
-      "summary": "Job Summary\n\nWe are seeking an experienced Business Analyst with expertise in Data Analytics, Mobility, and Payments domain. The role involves requirement gathering, functional documentation, stakeholder management, data analysis, and delivering mobility/payment solutions.\n\nKey Responsibilities\n\nGat",
-      "link": "https://www.shine.com/jobs/business-analyst-data-analytics-mobility-payments/jobitus/19399118",
-      "postedAt": "2026-08-05T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 5,
-      "matchedSkills": []
+      "matchScore": 4,
+      "matchedSkills": [
+        "power bi",
+        "python"
+      ]
     },
     {
       "title": "Senior Program Data Analyst — Remote & Dashboards",
@@ -3119,6 +3129,20 @@
         "sql",
         "power bi",
         "tableau"
+      ]
+    },
+    {
+      "title": "Alteryx Designer -( Excel / SQL/Alteryx Macros, BI Visualization ) - Bangalore",
+      "company": "WNS Global Services",
+      "location": "Gurugram, IN",
+      "summary": "Company Description\n\nWNS, part of Capgemini, is an Agentic AI-powered leader in intelligent operations and transformation, serving more than 700 clients across 10 industries, including Banking and Financial Services, Healthcare, Insurance, Shipping and Logistics, and Travel and Hospitality. We bring",
+      "link": "https://jobs.smartrecruiters.com/WNSGlobalServices144/744000164762390-alteryx-designer-excel-sql-alteryx-macros-bi-visualization-bangalore-",
+      "postedAt": "2026-12-07T07:31:13.174Z",
+      "source": "naukri",
+      "matchScore": 3,
+      "matchedSkills": [
+        "sql",
+        "excel"
       ]
     },
     {
@@ -3526,6 +3550,19 @@
       "matchedSkills": [
         "sql",
         "tableau"
+      ]
+    },
+    {
+      "title": "Data Analyst Internship (Freshers / Entry Level)",
+      "company": "Maxgen Technologies Private Limited",
+      "location": "Pune, IN",
+      "summary": "Role Overview & Responsibilities\n• Assist in collecting, cleaning, and preprocessing structured and unstructured data sets.\n• Build analytical dashboards and SQL queries to uncover actionable operational metrics.\n• Implement baseline statistical or machine learning models under senior mentorship.\n• ",
+      "link": "https://freshersbridge.in/jobs/data-analyst-internship-maxgen-technologies-private-limited",
+      "postedAt": "2026-12-07T07:31:13.174Z",
+      "source": "naukri",
+      "matchScore": 2,
+      "matchedSkills": [
+        "sql"
       ]
     },
     {
@@ -6090,42 +6127,6 @@
       "link": "https://www.disneycareers.com/en/job/washington/data-platforms-analyst-national-geographic/391/98895946992",
       "postedAt": "2026-08-07T00:00:00.000Z",
       "source": "indeed",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Data Analyst Trainer",
-      "company": "Arbor Academy",
-      "location": "Bhubaneswar, IN",
-      "summary": "🚀 We're Hiring: Data Analyst + Generative AI + Agentic AI Trainer 📍 Location: Bhubaneswar, Odisha (Online)\n\n🏢 Company: Arbor Academy\n\n💼 Role: Trainer / Faculty / Corporate Trainer\n\n🕒 Employment Type: Full-Time | Part-Time | Freelance\n\n🎯 Experience: 5+ Years Are you passionate about Data Analyt",
-      "link": "https://bebee.com/in/jobs/data-analyst-trainer-arbor-academy-bhubaneshwar--fj-2296323890",
-      "postedAt": "2026-08-05T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "03 Tableau and SQL Dashboard Expert (Gurgaon, India) JobCode JC0015831",
-      "company": "WLEN WorldJobs LLP",
-      "location": "Gurugram, IN",
-      "summary": "Job Description\n\n5-8 years of experience in analytics, SQL, tableau\n\nGurgaon\n\nNP: Immediate-15 Days\n\n5+ years of strong experience in creating dashboards in Tableau (preferred)\n\nData Modelling & Preparation -\n\nCreate and manage Tableau data sources, joins, blends, and relationships.\n\nPerform data wr",
-      "link": "https://www.shine.com/jobs/tableau-and-sql-dashboard-expert-gurgaon-india-jobcode-jc/wlen-worldjobs-llp/19396009",
-      "postedAt": "2026-08-05T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": [
-        "sql",
-        "tableau"
-      ]
-    },
-    {
-      "title": "Senior Data Analyst & Trainer",
-      "company": "Finprov Learning",
-      "location": "Kochi, IN",
-      "summary": "Senior Data Analyst & Trainer\n\nExperience:\n\n2- 3 Years\nLocation:\n\nKochi (Corporate Office)\n\nJob Summary\n\nWe are looking for a highly analytical and experienced\nSenior Data Analyst & Trainer to join our team. The primary focus of this role is to analyze business data, generate actionable insights, bu",
-      "link": "https://bebee.com/in/jobs/senior-data-analyst-trainer-finprov-learning-kochi-kerala--t7xk-789303990",
-      "postedAt": "2026-08-05T00:00:00.000Z",
-      "source": "naukri",
       "matchScore": 1,
       "matchedSkills": []
     }
