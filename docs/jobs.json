@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T01:43:18.613Z",
+  "lastUpdated": "2026-12-08T17:59:16.745Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
@@ -17,6 +17,22 @@
         "power bi",
         "tableau",
         "python"
+      ]
+    },
+    {
+      "title": "Data Analyst - SQL, Excel, Tableau/Power BI, with Salesforce",
+      "company": "HireLane",
+      "location": "Remote",
+      "summary": "The Data Insight Analyst is responsible for acquiring, managing and analyzing data that will be presented to internal teams, clients and partners. DUTIES AND RESPONSIBILITIES: • Developing reports and analytics using data from data warehouse and Salesforce using Excel, SQL, Tableau, and other report",
+      "link": "https://dailyjobs.30n.lovestoblog.com/job/data-analyst-sql-excel-tableau-power-bi-with-salesforce/",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 10,
+      "matchedSkills": [
+        "sql",
+        "power bi",
+        "excel",
+        "tableau"
       ]
     },
     {
@@ -357,22 +373,6 @@
       ]
     },
     {
-      "title": "Remote Data Analyst — Real Estate Insights & Dashboards",
-      "company": "Jonesbororealtycompany",
-      "location": "Remote",
-      "summary": "Jonesbororealtycompany is seeking a Data Analyst to collect, analyze, and interpret large datasets from sales, marketing, and finance to drive data-driven decisions.\n\nYou will build and maintain databases and dashboards using SQL, Excel, Tableau or Power BI, collaborate with cross-functional teams, ",
-      "link": "https://www.jobleads.com/us/job/remote-data-analyst-real-estate-insights-dashboards--colorado--e99906e4b6352aa7441f8661406852501",
-      "postedAt": "2026-08-06T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 9,
-      "matchedSkills": [
-        "sql",
-        "power bi",
-        "excel",
-        "tableau"
-      ]
-    },
-    {
       "title": "Business Data Analyst Intern | SQL, Excel, Dashboard Development & MIS Reporting",
       "company": "College KakshA",
       "location": "India",
@@ -664,6 +664,33 @@
       "matchedSkills": [
         "power bi",
         "tableau"
+      ]
+    },
+    {
+      "title": "Remote Data Analyst | SQL, Tableau & EDI Expert",
+      "company": "VIVA",
+      "location": "Remote",
+      "summary": "VIVA USA Inc. is seeking a Data Analyst to collect, organize, and analyze data from various sources. You will compile data definitions, usage, labeling standards, and source system information to produce IT-ready information.\n\nThe role also involves troubleshooting and maintaining reporting systems ",
+      "link": "https://www.jobleads.com/us/job/remote-data-analyst-sql-tableau-edi-expert--united-states--e491fa97e16c23a1095a6fda85c4b0752",
+      "postedAt": "2026-12-04T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 7,
+      "matchedSkills": [
+        "sql",
+        "tableau"
+      ]
+    },
+    {
+      "title": "Data Analyst/Python Programmer - Remote",
+      "company": "HireLane",
+      "location": "Remote",
+      "summary": "Data Analyst / BI Analyst Turn Analytical Thinking Into a Tech Career If you enjoy working with numbers, reports, dashboards, and business questions, a data analyst or BI analyst path can be a strong entry point into technology. Companies need people who can transform raw data into insights that sup",
+      "link": "https://dailyjobs.30n.lovestoblog.com/job/data-analyst-python-programmer-remote-7f7418d6/",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 7,
+      "matchedSkills": [
+        "python"
       ]
     },
     {
@@ -1723,17 +1750,6 @@
         "excel",
         "python"
       ]
-    },
-    {
-      "title": "Data Analyst Intern  Indore.",
-      "company": "Hexcode Think Private Limited",
-      "location": "Indore, IN",
-      "summary": "Company: Hexcode Think Pvt. Ltd.\n\nProduct: Superblock Omnichannel Customer Communication Platform\n\nWebsite: https://www.superblock.chat\n\nLocation: Indore, Madhya Pradesh (Indore)\n\nInternship Duration:2 Months\n\nJob Description\n\nJoin Superblock, an AI-powered SaaS platform by Hexcode Think Pvt. Ltd., ",
-      "link": "https://www.shine.com/jobs/data-analyst-intern-indore/hexcode-think-private-limited/19408629",
-      "postedAt": "2026-08-07T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 6,
-      "matchedSkills": []
     },
     {
       "title": "Sales Data Analyst",
@@ -2833,17 +2849,6 @@
       ]
     },
     {
-      "title": "DATA ANALYST",
-      "company": "AaraTechnologies Inc",
-      "location": "Remote",
-      "summary": "<>Data Analyst Retail & E-Commerce (2-3 Years Experience)\n\nCompany: AaraTech Inc\nAbout the Role\n\nAaraTech Inc is seeking a Data Analyst Retail & E-Commerce to support reporting and analytics for retail and ecommerce platforms. This role involves analyzing sales and transaction data, building dashboa",
-      "link": "https://www.dice.com/job-detail/3a010151-270d-4017-ae26-e0d6ad11ff04",
-      "postedAt": "2026-08-07T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 5,
-      "matchedSkills": []
-    },
-    {
       "title": "Python Developer — Automation, Integrations & Power BI (Freshers / Entry Level)",
       "company": "Bold Business",
       "location": "Mumbai, IN",
@@ -3143,6 +3148,20 @@
       "matchScore": 3,
       "matchedSkills": [
         "sql",
+        "excel"
+      ]
+    },
+    {
+      "title": "Business Intelligence Analyst - Power BI, Advance Excel, Workday Reporting",
+      "company": "CONVERSE PLACEMENT SERVICES INDIA PRIVATE LIMITED",
+      "location": "India",
+      "summary": "Role Summary\nSuccessful candidates will leverage their expertise in data analysis to transform complex datasets into actionable insights, ultimately driving strategic business decisions.\n\nResponsibilities\n- Create and maintain interactive dashboards and reports in Power BI to visualize essential per",
+      "link": "https://www.shine.com/jobs/business-intelligence-analyst-power-bi-advance-excel-workday-reporting/converse-placement-services-india-private-limited/20188975",
+      "postedAt": "2026-12-04T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 3,
+      "matchedSkills": [
+        "power bi",
         "excel"
       ]
     },
@@ -3589,6 +3608,17 @@
       "matchedSkills": [
         "sql"
       ]
+    },
+    {
+      "title": "Data Analytics Intern",
+      "company": "Best Course News",
+      "location": "India",
+      "summary": "#### Data Analytics Intern##### Gaibi Sahib Technologies Private Limited* Nalwa###### Salary: NA#### Description\\*Job Title\\* – Data Analytics Intern\\*Company Name\\* : Gaibi Sahib Technologies Private Limited\\*Location\\* : HaryanaExperience : 0 -1 Years\\*Duration\\* : Full time opportunity\\*Work Mode",
+      "link": "https://www.jobleads.com/in/job/data-analytics-intern--haryana--ecb077dd59d6dee5d4a2f127950616e42",
+      "postedAt": "2026-12-04T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 2,
+      "matchedSkills": []
     },
     {
       "title": "Data Analytics & Business Intelligence Intern",
@@ -5003,6 +5033,17 @@
       ]
     },
     {
+      "title": "Business Data Analyst - REMOTE at Unitronics - PLC & Automation products Saint Louis, MO",
+      "company": "Comunidade Metodista",
+      "location": "Remote",
+      "summary": "Business Data Analyst - REMOTE job at Unitronics - PLC & Automation products. Saint Louis, MO.\n\nJob Title: Business Data Analyst – REMOTE\n\nLocation: Remote (U.S. Based)\n\nJob Type: Full-Time\n\nDepartment: Data & Analytics / Business Intelligence\n\nReports To: Manager/Director of Business Analytics\n\nAbo",
+      "link": "https://www.jobleads.com/us/job/business-data-analyst-remote-at-unitronics-plc-automation-products-saint-louis-mo--st-louis--ee5525a141bac10e236caa7cafc21a943",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 1,
+      "matchedSkills": []
+    },
+    {
       "title": "Senior Data Analyst",
       "company": "Parekh Brothers Jewellers",
       "location": "Nagpur, IN",
@@ -6094,42 +6135,6 @@
         "tableau",
         "python"
       ]
-    },
-    {
-      "title": "Entry-Level Healthcare Data Analyst (Remote  United States)",
-      "company": "vmysmartpros",
-      "location": "India",
-      "summary": "The Tech System\n\nClean, validate, and structure healthcare datasets from electronic health records (EHR), claims, and operational systems\n\nPerform descriptive data analysis to identify trends, patterns, and anomalies under the guidance of senior analysts\n\nAssist in the development and maintenance of",
-      "link": "https://www.shine.com/jobs/entry-level-healthcare-data-analyst-remote-united-states/vmysmartpros/19408292",
-      "postedAt": "2026-08-07T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Power BI vs. Tableau Which Should International Canadian Students Learn First",
-      "company": "Futurebits",
-      "location": "India",
-      "summary": "Networking is like assembling a rock band; you want diversity, and everyone needs to play their part. We will chat about the perks of a diverse network and spill the beans on strategies to connect with your future managers/colleagues/recruiters from your industry. Lets engage the LinkedIn search eng",
-      "link": "https://www.shine.com/jobs/power-bi-vs-tableau-which-should-international-canadian-students-learn-first/futurebits/19403585",
-      "postedAt": "2026-08-07T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": [
-        "power bi",
-        "tableau"
-      ]
-    },
-    {
-      "title": "Data Platforms Analyst - National Geographic",
-      "company": "National Geographic",
-      "location": "Washington, US",
-      "summary": "Job Summary\nNational Geographic is seeking a technically skilled and intellectually curious Data Platforms Analyst to help power our data-driven decision-making and audience strategy across its subscription business. This role supports the architecture, optimization and governance of National Geogra",
-      "link": "https://www.disneycareers.com/en/job/washington/data-platforms-analyst-national-geographic/391/98895946992",
-      "postedAt": "2026-08-07T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 1,
-      "matchedSkills": []
     }
   ]
 }
