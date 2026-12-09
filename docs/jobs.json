@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T03:36:04.680Z",
+  "lastUpdated": "2026-12-09T20:26:14.286Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
@@ -114,6 +114,37 @@
         "power bi",
         "excel",
         "tableau"
+      ]
+    },
+    {
+      "title": "Data Analyst - Python/ Power BI/ SQL (Noida)",
+      "company": "Tangence India",
+      "location": "Noida, IN",
+      "summary": "Job Title: Data Analyst\nAbout the Role\nWe are looking for an experienced Data Analyst with a robust background in Business Analytics, Data Visualization, and Data-Driven Reporting . The ideal candidate should have hands-on experience in Adobe Analytics, Tableau, Microsoft Power BI, Power Query, and ",
+      "link": "https://www.shine.com/jobs/data-analyst-python-power-bi-sql-noida/tangence-india/20203936",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 9,
+      "matchedSkills": [
+        "sql",
+        "power bi",
+        "tableau",
+        "python"
+      ]
+    },
+    {
+      "title": "Data Analyst Intern (Excel & SQL)",
+      "company": "College KakshA",
+      "location": "India",
+      "summary": "Role OverviewCollect, clean and organise datasets using Microsoft Excel and SQL, then build interactive Power BI dashboards and visual reports that surface trends and support better business decisions.\n\nResponsibilitiesCollect, organise and maintain datasets for analysis.Clean and analyse data with ",
+      "link": "https://www.shine.com/jobs/data-analyst-intern-excel-sql/college-kaksha/20194875",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 9,
+      "matchedSkills": [
+        "sql",
+        "power bi",
+        "excel"
       ]
     },
     {
@@ -369,6 +400,21 @@
         "power bi",
         "excel",
         "tableau",
+        "python"
+      ]
+    },
+    {
+      "title": "Data Analyst (SQL / Python / Power BI)  W2  USA",
+      "company": "Kani Solutions",
+      "location": "Remote",
+      "summary": "Title: Data Analyst (SQL, Python, Power BI) — Multiple Openings\nLocation: Remote / Onsite — USA Only\nEmployment Type: Full-Time W2\nNo C2C | No Corp-to-Corp | No Sponsorship\nAbout the Role:\nWe are hiring multiple Data Analysts to turn business data into clear dashboards and insights for US stakeholde",
+      "link": "https://www.dice.com/job-detail/1a501fab-6064-484d-ad2a-7a32502046f4",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 8,
+      "matchedSkills": [
+        "sql",
+        "power bi",
         "python"
       ]
     },
@@ -649,6 +695,19 @@
       "matchedSkills": [
         "power bi",
         "tableau"
+      ]
+    },
+    {
+      "title": "Junior Data Analyst (Power BI)",
+      "company": "confidential",
+      "location": "Pune, IN",
+      "summary": "Mhtechin is hiring for the role Junior Data Analyst\n\nResponsibilities of the Candidate :\n\nCollect, clean, process, and analyze structured and unstructured data from various sources , supporting business analysis and data-driven decision-making.\n\nDevelop and maintain business reports, interactive das",
+      "link": "https://www.shine.com/jobs/junior-data-analyst-power-bi/confidential/20194862",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 7,
+      "matchedSkills": [
+        "power bi"
       ]
     },
     {
@@ -1781,6 +1840,28 @@
       "matchedSkills": []
     },
     {
+      "title": "Data Analyst  Finance",
+      "company": "Paytm",
+      "location": "Bengaluru, IN",
+      "summary": "Role Overview\nPaytm is hiring an on-roll Data Analyst in Bangalore with prior experience on a Finance team. The role analyzes financial data, tracks payments performance and automates daily reporting. You will work closely with the Finance, FP&A and Product teams.\n\nWhat You Will Do\nBuild and maintai",
+      "link": "https://www.shine.com/jobs/data-analyst-finance/paytm/20193809",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 5,
+      "matchedSkills": []
+    },
+    {
+      "title": "HR Data Analyst",
+      "company": "HireLane",
+      "location": "India",
+      "summary": "Job Description: Gather, clean, and maintain HR data from various sources, including HRIS (Human Resource Information Systems), payroll systems, and performance management tools. Ensure data integrity and accuracy through regular audits and validation processes. Analyze HR metrics, including recruit",
+      "link": "https://www.shine.com/jobs/hr-data-analyst/hirelane/20193010",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 5,
+      "matchedSkills": []
+    },
+    {
       "title": "Remote AI Data Analyst | Turn Data Into Business Insights",
       "company": "Iitjobs Inc.",
       "location": "Remote",
@@ -1843,6 +1924,28 @@
       "link": "https://www.dice.com/job-detail/58b1b58e-7f86-47c6-a00f-ed5defbd1065",
       "postedAt": "2026-12-04T00:00:00.000Z",
       "source": "indeed",
+      "matchScore": 5,
+      "matchedSkills": []
+    },
+    {
+      "title": "Data Analyst",
+      "company": "C-RAW",
+      "location": "India",
+      "summary": "Job Description: Data AnalystCompany: C-RAW Pvt. Ltd.\n\nDepartment: Research & Analytics\n\nEmployment Type: Full-time\n\nLocation: Visakhapatnam, Andhra Pradesh\n\nAbout the RoleC-RAW Pvt. Ltd. is looking for a detail-oriented and analytical Data Analyst to collect, clean, process, and interpret data to g",
+      "link": "https://bebee.com/in/jobs/data-analyst-c-raw--fj-2502899372",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 5,
+      "matchedSkills": []
+    },
+    {
+      "title": "Data Analyst – Finance",
+      "company": "Paytm",
+      "location": "Bengaluru, IN",
+      "summary": "Role Overview\n\nPaytm is hiring an on-roll Data Analyst in Bangalore with prior experience on a Finance team. The role analyzes financial data, tracks payments performance and automates daily reporting. You will work closely with the Finance, FP&A and Product teams.\n\nWhat You Will Do\n\nBuild and maint",
+      "link": "https://revopscareers.com/job/paytm-data-analyst-finance-bengaluru-karnataka-india/",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "source": "naukri",
       "matchScore": 5,
       "matchedSkills": []
     },
@@ -2818,33 +2921,6 @@
       "matchedSkills": []
     },
     {
-      "title": "Data Analyst & Data Science Trainer (Hyderabad)",
-      "company": "Vihara Tech Las Pu",
-      "location": "Hyderabad, IN",
-      "summary": ":\n\nViharaTech is looking for an experienced and passionate Data Analytics & Data Science Trainer who can deliver high-quality, industry-oriented training programs for students and professionals. The trainer will be responsible for teaching Data Analytics, Data Science, Machine Learning, and AI conce",
-      "link": "https://www.shine.com/jobs/data-analyst-data-science-trainer-hyderabad/vihara-tech-las-pu/19416160",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 5,
-      "matchedSkills": []
-    },
-    {
-      "title": "Data Analyst (3 To 8 Years) (Hyderabad)",
-      "company": "Erudio Technologies",
-      "location": "Hyderabad, IN",
-      "summary": "Role & responsibilities\n\n- Collect, clean, and analyze data from multiple sources to generate business insights.\n- Write SQL queries to extract, transform, and validate data.\n- Develop interactive dashboards and reports using Power BI/Tableau and Excel.\n- Perform data validation and ensure data accu",
-      "link": "https://www.shine.com/jobs/data-analyst-3-to-8-years-hyderabad/erudio-technologies/19411542",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 5,
-      "matchedSkills": [
-        "sql",
-        "power bi",
-        "excel",
-        "tableau"
-      ]
-    },
-    {
       "title": "Python Developer — Automation, Integrations & Power BI (Freshers / Entry Level)",
       "company": "Bold Business",
       "location": "Mumbai, IN",
@@ -3538,34 +3614,6 @@
       "matchScore": 3,
       "matchedSkills": [
         "python"
-      ]
-    },
-    {
-      "title": "Senior Business Analyst – Japan careerzynith Store Customer Service, Data Analytics & Insight Generation (SQL, Tableau, Bilingual)",
-      "company": "Sendbird",
-      "location": "Remote",
-      "summary": "About careerzynith\n\ncareerzynith is a global leader in e‑commerce and digital retail, dedicated to delivering an unparalleled customer experience across every market we serve. With a mission to be the world’s most customer‑centric organization, careerzynith invests heavily in technology, data‑driven",
-      "link": "https://anchormust.lovestoblog.com/remote-jobs/senior-business-analyst-japan-careerzynith-store-customer-service-data-analytics-insight-generation",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 3,
-      "matchedSkills": [
-        "sql",
-        "tableau"
-      ]
-    },
-    {
-      "title": "Senior Business Analyst – SQL, Tableau & Cruise Operations (Remote)",
-      "company": "Park West Gallery",
-      "location": "Remote",
-      "summary": "Senior Business Analyst – SQL, Tableau & Cruise OperationsJoin the Global Leader in Cruise Ship Art Experiences\n\nFounded in 1969, Park West Gallery is the world's largest art dealer at sea, bringing fine art experiences to millions of guests aboard more than 100 luxury cruise ships worldwide. Throug",
-      "link": "https://www.monster.com/job-openings/senior-business-analyst-sql-tableau-cruise-operations-remote-miami-lakes-fl--32c01aa0-978b-4ef4-925d-2cc653ed8575",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 3,
-      "matchedSkills": [
-        "sql",
-        "tableau"
       ]
     },
     {
@@ -4988,32 +5036,6 @@
       "matchedSkills": []
     },
     {
-      "title": "Senior Data Analyst",
-      "company": "Seternity Solutions",
-      "location": "Ajmer, IN",
-      "summary": "Key Responsibilities Analyze large datasets and generate insights\n\nDevelop dashboards and automated reports\n\nSupport business teams with data-driven analysis\n\nImprove data processes and reporting structures\n\nReview and validate analytical outputs Skills Advanced Excel and data analysis\n\nData visuali",
-      "link": "https://bebee.com/in/jobs/senior-data-analyst-seternity-solutions-ajmer--fj-2302764815",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 2,
-      "matchedSkills": [
-        "excel"
-      ]
-    },
-    {
-      "title": "Data Analytics trainer",
-      "company": "EXCELR EDTECH PRIVATE LIMITED",
-      "location": "Thane, IN",
-      "summary": "About ExcelR:\n\r\nExcelR is a leading edtech company founded by distinguished alumni of IIM and ISB, dedicated to transforming careers through world-class upskilling. Recognized twice with the Deloitte Fast 50 Award, ExcelR is one of Indias fastest-growing tech companies. With an employee size of 450+",
-      "link": "https://www.shine.com/jobs/data-analytics-trainer/excelr-edtech-private-limited/19409271",
-      "postedAt": "2026-08-07T14:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 2,
-      "matchedSkills": [
-        "excel"
-      ]
-    },
-    {
       "title": "12490-Senior Data Engineer- PBI Developer PBI + Excel (Hybrid)",
       "company": "ObjectWin Technology India Pvt. Ltd",
       "location": "India",
@@ -6103,33 +6125,6 @@
       "matchedSkills": [
         "power bi",
         "tableau"
-      ]
-    },
-    {
-      "title": "Senior Financial Data Analyst",
-      "company": "vmysmartpros",
-      "location": "Remote",
-      "summary": "As a Sr. Financial Data Analyst, you will leverage advanced analytics, automation, and financial modeling to support the Finance and Accounting departments. You will design and optimize processes to streamline monthly reporting, accelerate close and audit cycles, and ensure data accuracy. Collaborat",
-      "link": "https://www.mysmartpros.com/tuition/job/senior-financial-data-analyst-3/",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Senior Lead BI Engineer Tableau Python",
-      "company": "Brillio",
-      "location": "Mumbai, IN",
-      "summary": "Senior Lead BI EngineerPrimary SkillsAlteryx, Tableau, SQL, Tableau Prep, Advanced ExcelJob requirementsSkill- Python, SQL, Tableau and SCM domain, excellent communication skills\n\nDetailed JD\n\nInteractive Dashboard Engineering: Design, build, and maintain high-performance, user-friendly Tableau dash",
-      "link": "https://www.shine.com/jobs/senior-lead-bi-engineer-tableau-python/brillio/19412046",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": [
-        "sql",
-        "excel",
-        "tableau",
-        "python"
       ]
     }
   ]
