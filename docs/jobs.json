@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T09:04:43.280Z",
+  "lastUpdated": "2026-12-12T05:38:35.227Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
@@ -402,23 +402,6 @@
       ]
     },
     {
-      "title": "Data Analyst II (SQL Developer)",
-      "company": "vmysmartpros",
-      "location": "Remote",
-      "summary": "Bachelor's degree,2+ years data analyst experience,advanced hands-on SQL,Microsoft Excel,data visualization (Tableau,Microsoft Power BI);R/Python and Zoho Analytics preferred;strong communication and problem-solving.Key Responsibilitiesgathering datacleaning datacreating reportsSkills & ToolsSQL, Mi",
-      "link": "https://www.mysmartpros.com/tuition/job/data-analyst-ii-sql-developer-a768be38/",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 9,
-      "matchedSkills": [
-        "sql",
-        "power bi",
-        "excel",
-        "tableau",
-        "python"
-      ]
-    },
-    {
       "title": "Data Analyst (SQL / Python / Power BI)  W2  USA",
       "company": "Kani Solutions",
       "location": "Remote",
@@ -694,6 +677,22 @@
       "matchScore": 8,
       "matchedSkills": [
         "sql",
+        "excel",
+        "python"
+      ]
+    },
+    {
+      "title": "Remote Data & Insights Analyst",
+      "company": "1 League for Innovation in the Community College",
+      "location": "Remote",
+      "summary": "Front Range Community College (FRCC) seeks a Data Analyst in the Office of Data Science and Institutional Research to support data‑driven decisions across three colleges. The role emphasizes SQL, Python, Power BI, and Excel to deliver operational reporting and strategic insights.\n\nThe analyst collab",
+      "link": "https://www.jobleads.com/us/job/remote-data-insights-analyst--arizona--e5a139f34641a22d3431746762d729703",
+      "postedAt": "2026-12-10T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 7,
+      "matchedSkills": [
+        "sql",
+        "power bi",
         "excel",
         "python"
       ]
@@ -1776,38 +1775,6 @@
         "power bi",
         "excel",
         "tableau"
-      ]
-    },
-    {
-      "title": "Data Insight Analyst -SQL, Excel, Tableau/Power BI, Salesforce Hiring ASAP",
-      "company": "vmysmartpros",
-      "location": "Remote",
-      "summary": "AssistRx develops technology-enabled patient access and support solutions for the specialty pharmaceutical industry, helping improve access to therapies and patient care. In this role, you will help turn complex data into clear, actionable insights that support internal teams, clients, and partners.",
-      "link": "https://www.mysmartpros.com/tuition/job/data-insight-analyst-sql-excel-tableau-power-bi-salesforce-hiring-asap-aa0c273c/",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 6,
-      "matchedSkills": [
-        "sql",
-        "power bi",
-        "excel",
-        "tableau"
-      ]
-    },
-    {
-      "title": "Data Visualization Intern | Power BI | SQL | Excel | Python",
-      "company": "Wake Up Whistle",
-      "location": "India",
-      "summary": "Job Title: Data Visualization Intern | Power BI | SQL | Excel | Python Company: Wake Up Whistle\n\nJob Type: Full-Time\n\nExperience: 0–3 Years\n\nLocation: Remote Role Overview:\n\nJoin our analytics team and help convert business data into clear reports, dashboards, and actionable insights. Key Responsibi",
-      "link": "https://bebee.com/in/jobs/data-visualization-intern-power-bi-sql-excel-python-wake-up-whistle-jamai--fj-2303448947",
-      "postedAt": "2026-08-08T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 6,
-      "matchedSkills": [
-        "sql",
-        "power bi",
-        "excel",
-        "python"
       ]
     },
     {
@@ -3624,6 +3591,19 @@
       "title": "Data Analyst Internship (Freshers / Entry Level)",
       "company": "Maxgen Technologies Private Limited",
       "location": "Pune, IN",
+      "summary": "Role Overview & Responsibilities\nAssist in collecting, cleaning, and preprocessing structured and unstructured data sets.\nBuild analytical dashboards and SQL queries to uncover actionable operational metrics.\nImplement baseline statistical or machine learning models under senior mentorship.\nCollabor",
+      "link": "https://www.shine.com/jobs/data-analyst-internship-freshers-entry-level/maxgen-technologies-private-limited/20203105",
+      "postedAt": "2026-12-08T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 2,
+      "matchedSkills": [
+        "sql"
+      ]
+    },
+    {
+      "title": "Data Analyst Internship (Freshers / Entry Level)",
+      "company": "Maxgen Technologies Private Limited",
+      "location": "Pune, IN",
       "summary": "Role Overview & Responsibilities\n• Assist in collecting, cleaning, and preprocessing structured and unstructured data sets.\n• Build analytical dashboards and SQL queries to uncover actionable operational metrics.\n• Implement baseline statistical or machine learning models under senior mentorship.\n• ",
       "link": "https://freshersbridge.in/jobs/data-analyst-internship-maxgen-technologies-private-limited",
       "postedAt": "2026-12-07T07:31:13.174Z",
@@ -5040,6 +5020,28 @@
       "matchedSkills": []
     },
     {
+      "title": "Data Analyst (3-5 years) - 30 days or less- Gurgaon",
+      "company": "Employee Forums",
+      "location": "Mumbai, IN",
+      "summary": "This is a data analyst role with Employee Forums, listed in Navi Mumbai. It suits an analyst with 3 to 5 years of experience who can investigate business and product data, build reporting, and communicate findings to stakeholders.\nWhat you’ll do\n• Analyze large datasets to find trends and useful bus",
+      "link": "https://jobsfrontrunner.com/jobs/employee-forums-data-analyst-3-5-years-30-days-or-less-gurgaon-1nclt",
+      "postedAt": "2026-12-11T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 1,
+      "matchedSkills": []
+    },
+    {
+      "title": "Senior Data Analyst | Remote Midwest, Strategic Insights",
+      "company": "Sodexo Live!",
+      "location": "Remote",
+      "summary": "Sodexo Live! is seeking a Senior Data Analyst based in the Chicago market for a remote role with travel to local Chicago-area locations and other Midwest units.\n\nYou will help transform data into strategic insights, design analytical models, validate data integrity, and deliver reporting that inform",
+      "link": "https://www.jobleads.com/us/job/senior-data-analyst-remote-midwest-strategic-insights--chicago--e4962343c4377d75775dd068fc1dbc304",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 1,
+      "matchedSkills": []
+    },
+    {
       "title": "12490-Senior Data Engineer- PBI Developer PBI + Excel (Hybrid)",
       "company": "ObjectWin Technology India Pvt. Ltd",
       "location": "India",
@@ -6113,20 +6115,6 @@
       "matchScore": 1,
       "matchedSkills": [
         "sql",
-        "power bi",
-        "tableau"
-      ]
-    },
-    {
-      "title": "Associate Manager Data Analytics Ahmedabad",
-      "company": "Adani Enterprises",
-      "location": "Ahmedabad, IN",
-      "summary": "Associate Manager Key Responsibilities Analyze large-scale operational and business datasets to identify trends, performance gaps, and improvement prospects. Develop and maintain dashboards, reports, and KPI tracking tools using Power BI, Tableau, or similar visualization platforms. Perform data ext",
-      "link": "https://www.shine.com/jobs/associate-manager-data-analytics-ahmedabad/adani-enterprises/19421432",
-      "postedAt": "2026-08-09T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": [
         "power bi",
         "tableau"
       ]
