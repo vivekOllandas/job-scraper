@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T11:53:55.536Z",
+  "lastUpdated": "2026-12-20T17:05:50.870Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
@@ -733,6 +733,20 @@
       ]
     },
     {
+      "title": "Data Analyst - SQL, Python, R",
+      "company": "Green Leaf Consultants..",
+      "location": "Mumbai, IN",
+      "summary": "What This Job Is\n\nThis role is a great fit for someone who enjoys transforming raw data into meaningful insights that can drive business outcomes. As a Data Analyst in Mumbai, you will leverage your analytical skills to empower various departments through data-driven decision-making.\n\nWhat You Will ",
+      "link": "https://www.shine.com/jobs/data-analyst-sql-python-r/green-leaf-consultants/20333893",
+      "postedAt": "2026-12-19T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 7,
+      "matchedSkills": [
+        "sql",
+        "python"
+      ]
+    },
+    {
       "title": "Remote Data Analyst - ML & Visualization; Tableau​/Power BI",
       "company": "Zantech",
       "location": "Remote",
@@ -1087,6 +1101,19 @@
       "source": "naukri",
       "matchScore": 6,
       "matchedSkills": []
+    },
+    {
+      "title": "Data Analyst Immediate Joiners Preferred Namakkal (India)",
+      "company": "Eagan Tech",
+      "location": "India",
+      "summary": "Data Analyst Immediate Joiners Preferred Namakkal (India)\n\nWE ARE HIRING!\n\nData Analyst\n\nExperience: 1 - 2 Years\n\nJob Location: Namakkal\n\nEmployment Type: Full-Time\nJob Responsibilities\n• Collect, clean and validate data from multiple sources to ensure accuracy.\n• Write SQL queries to extract and an",
+      "link": "https://www.shine.com/jobs/data-analyst-immediate-joiners-preferred-namakkal-india/eagan-tech/20279028?jobtype=cr&position_in_results=1",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 6,
+      "matchedSkills": [
+        "sql"
+      ]
     },
     {
       "title": "Business Analyst - SQL, Snowflake, Data Analytics",
@@ -6102,28 +6129,6 @@
       "location": "India",
       "summary": "Publication date : Jun 18, 2026, 12:00AM\nOrange Business is here!\n\nAbout us\n\nJoin us at Orange Business!\n\nWe are a network and digital integrator that understands the entire value chain of the digital world, freeing our customers to focus on the strategic initiatives that shape their business.\n\nEver",
       "link": "https://orange.jobs/gb/en/job/ICM-588484/Data-Architect-Modeler",
-      "postedAt": "2026-08-24T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Data Analyst - Senior II",
-      "company": "Federal Express Corporation AMEA",
-      "location": "India",
-      "summary": "Responsible for conducting data analysis to extract actionable insights, exploring datasets to uncover patterns and anomalies, analyzing historical data for trend identification and forecasting, investigating data discrepancies, providing user training and support on data analysis tools, communicati",
-      "link": "https://careers.fedex.com/data-analyst-senior-ii/job/FB617B2B57A8C4ACDF4E93729B3EAF15",
-      "postedAt": "2026-08-24T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Data Scientist Analyst",
-      "company": "Early Career",
-      "location": "Pune, IN",
-      "summary": "he Spec Analytics Intmd Analyst is a developing professional role. Deals with most problems independently and has some latitude to solve complex problems. Integrates in-depth specialty area knowledge with a solid understanding of industry standards and practices. Good understanding of how the team a",
-      "link": "https://jobs.citi.com/job/pune/data-scientist-analyst/287/99709899520",
       "postedAt": "2026-08-24T00:00:00.000Z",
       "source": "naukri",
       "matchScore": 1,
