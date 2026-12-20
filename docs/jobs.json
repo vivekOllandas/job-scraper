@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T04:33:26.653Z",
+  "lastUpdated": "2026-12-20T11:53:55.536Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
@@ -128,6 +128,23 @@
       "matchedSkills": [
         "sql",
         "power bi",
+        "tableau",
+        "python"
+      ]
+    },
+    {
+      "title": "Best Data Analyst Course in Pune With Placement Support (India)",
+      "company": "UV8489810",
+      "location": "Pune, IN",
+      "summary": "Start your career in analytics with our top-rated Data Analyst Course in Pune. Learn Excel, SQL, Python, Power BI, and Tableau with hands-on projects and expert guidance. Perfect for beginners and working professionals.",
+      "link": "https://in.jobrapido.com/jobpreview/786761198505820160",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 9,
+      "matchedSkills": [
+        "sql",
+        "power bi",
+        "excel",
         "tableau",
         "python"
       ]
@@ -727,6 +744,20 @@
       "matchedSkills": [
         "power bi",
         "tableau"
+      ]
+    },
+    {
+      "title": "Data Analyst  SQL / Power BI (26 Years)  Gurgaon",
+      "company": "Seventh Contact Hiring Solutions",
+      "location": "Mumbai, IN",
+      "summary": "Data Analyst SQL / Power BI (26 Years) GurgaonJob Description\n\nKey Responsibilities Data Analysis & Reporting\n• Write complex SQL queries, validate tracking data and develop business dashboards.\n• Monitor key business metrics, including acquisition, activation, retention, user engagement, GMV and mo",
+      "link": "https://www.shine.com/jobs/data-analyst-sql-power-bi-years-gurgaon/seventh-contact-hiring-solutions/20279198",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 7,
+      "matchedSkills": [
+        "sql",
+        "power bi"
       ]
     },
     {
@@ -5054,6 +5085,17 @@
       "matchedSkills": []
     },
     {
+      "title": "Data Analyst (3-6 years) - Gurgaon - Immediate Joiners Preferred",
+      "company": "Employee Forums",
+      "location": "Navi Mumbai, IN",
+      "summary": "Data Analyst (3-6 years) - Gurgaon - Immediate Joiners Preferred\n\nRole Overview:\nWe are looking for a data-driven and analytical professional to join our Data Analytics team. The role involves leveraging data to generate actionable insights, solve business problems, and support data-driven decision-",
+      "link": "https://www.shine.com/jobs/data-analyst-3-6-years-gurgaon-immediate-joiners-preferred/employee-forums/20346557",
+      "postedAt": "2026-12-19T17:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 1,
+      "matchedSkills": []
+    },
+    {
       "title": "Sr. Data Analyst",
       "company": "Time Hack Consulting",
       "location": "India",
@@ -6084,39 +6126,6 @@
       "link": "https://jobs.citi.com/job/pune/data-scientist-analyst/287/99709899520",
       "postedAt": "2026-08-24T00:00:00.000Z",
       "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Principal Data Architect",
-      "company": "The MITRE Corporation",
-      "location": "McLean, US",
-      "summary": "Why choose between doing meaningful work and having a fulfilling life? At MITRE, you can have both. That's because MITRE people are committed to tackling our nation's toughest challenges—and we're committed to the long-term well-being of our employees. MITRE is different from most technology compani",
-      "link": "https://careers.mitre.org/us/en/job/R116768/Principal-Data-Architect",
-      "postedAt": "2026-08-21T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Staff Software Engineer - Data Platform Team, Hyderabad",
-      "company": "Warner Bros. Discovery",
-      "location": "Hyderabad, IN",
-      "summary": "Welcome to Warner Bros. Discovery… the stuff dreams are made of.\n\nWho We Are…\nWhen we say, “the stuff dreams are made of,” we’re not just referring to the world of wizards, dragons and superheroes, or even to the wonders of Planet Earth. Behind WBD’s vast portfolio of iconic content and beloved bran",
-      "link": "https://careers.wbd.com/global/en/job/R000106140/Staff-Software-Engineer-Data-Platform-Team-Hyderabad",
-      "postedAt": "2026-08-21T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Data & AI Engineer - 90408785 - Remote",
-      "company": "Amtrak",
-      "location": "Washington, US",
-      "summary": "Your success is a train ride away!\n\nAs we move America’s workforce toward the future, Amtrak connects businesses and communities across the country. We employ more than 20,000 diverse, energetic professionals in a variety of career fields throughout the United States. The safety of our passengers, o",
-      "link": "https://careers.amtrak.com/job/Washington-Data-&-AI-Engineer-90408785-Remote-DC-20001/1383690700/",
-      "postedAt": "2026-08-15T00:00:00.000Z",
-      "source": "indeed",
       "matchScore": 1,
       "matchedSkills": []
     }
