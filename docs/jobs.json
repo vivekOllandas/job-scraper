@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T21:05:01.651Z",
+  "lastUpdated": "2026-12-20T04:33:26.653Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
@@ -2896,6 +2896,17 @@
       "postedAt": "2026-08-25T00:00:00.000Z",
       "source": "indeed",
       "matchScore": 5,
+      "matchedSkills": []
+    },
+    {
+      "title": "Data Science and Analytics Intern",
+      "company": "WeIntern",
+      "location": "India",
+      "summary": "Data Science & Data Analyst Intern Company: WeIntern Pvt. Ltd. Location: Pune, Kharadi, Maharashtra Job Type: Internship Work Mode: Work From Home / Work From Office Duration: 6 Months Stipend: ₹10,000 per month Experience: Fresher / Entry Level Openings: Multiple About WeIntern WeIntern Pvt. Ltd. i",
+      "link": "https://bebee.com/in/jobs/data-science-and-analytics-intern-weintern-remote--t7xk-1059642358",
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 4,
       "matchedSkills": []
     },
     {
@@ -6108,19 +6119,6 @@
       "source": "indeed",
       "matchScore": 1,
       "matchedSkills": []
-    },
-    {
-      "title": "Data Architect - 13+ years exp, Snowflake, dbt, Python",
-      "company": "Cisco",
-      "location": "Hyderabad, IN",
-      "summary": "Meet the Team\nBe part of the Cisco IT Data team, where technology, innovation, and collaboration drive real business value. Our team is at the forefront of designing and delivering scalable, secure, and advanced solutions that enable data-driven decision-making for Cisco's global business. We believ",
-      "link": "https://careers.cisco.com/global/en/job/CISCISGLOBAL2017847EXTERNALENGLOBAL/Data-Architect-13-years-exp-Snowflake-dbt-Python",
-      "postedAt": "2026-08-14T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": [
-        "python"
-      ]
     }
   ]
 }
