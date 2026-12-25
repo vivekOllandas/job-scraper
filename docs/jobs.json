@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T22:39:36.377Z",
+  "lastUpdated": "2026-12-25T05:30:45.243Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
@@ -1122,6 +1122,19 @@
       "postedAt": "2026-09-02T00:00:00.000Z",
       "source": "naukri",
       "matchScore": 7,
+      "matchedSkills": [
+        "sql"
+      ]
+    },
+    {
+      "title": "#147305 - Data Analyst - SQL, Snowflake and Dashboard Reporting",
+      "company": "Jobfern",
+      "location": "Remote",
+      "summary": "This contract Data Analyst role turns complex data into actionable insights for a set of customer help and support products. The analyst owns recurring analytics and reporting on usage, outcomes and satisfaction, queries and validates data in Snowflake, maintains dashboards, and provides analysis su",
+      "link": "https://1812.7s.ct.ws/job/147305-data-analyst-sql-snowflake-and-dashboard-reporting-5e5632a3",
+      "postedAt": "2026-12-22T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 6,
       "matchedSkills": [
         "sql"
       ]
@@ -2997,17 +3010,6 @@
       "location": "Patrick AFB, US",
       "summary": "L3Harris is dedicated to recruiting and developing high-performing talent who are passionate about what they do. Our employees are unified in a shared dedication to our customers’ mission and quest for professional growth. L3Harris provides an inclusive, engaging environment designed to empower empl",
       "link": "https://www.careerbuilder.com/job-details/lead-software-engineer-data-analyst-ts-sci-patrick-air-force-base-fl--97af50bb-fd31-4583-8ac5-12baf5048036?trk=bingjobs",
-      "postedAt": "2026-08-31T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 5,
-      "matchedSkills": []
-    },
-    {
-      "title": "Lead, Software Engineer - Data Analyst TS/SCI",
-      "company": "L3Harris",
-      "location": "Patrick AFB, US",
-      "summary": "L3Harris is dedicated to recruiting and developing high-performing talent who are passionate about what they do. Our employees are unified in a shared dedication to our customers’ mission and quest for professional growth. L3Harris provides an inclusive, engaging environment designed to empower empl",
-      "link": "https://www.careerbuilder.com/job-details/lead-software-engineer-data-analyst-ts-sci-patrick-air-force-base-fl--d992188f-04cd-441c-87f3-b6d090e1f329?trk=bingjobs",
       "postedAt": "2026-08-31T00:00:00.000Z",
       "source": "indeed",
       "matchScore": 5,
