@@ -1,8 +1,25 @@
 {
-  "lastUpdated": "2027-01-01T06:14:31.755Z",
+  "lastUpdated": "2027-01-01T19:40:52.963Z",
   "query": "data analyst power bi sql excel tableau",
   "count": 500,
   "jobs": [
+    {
+      "title": "Data Analyst - Entry Level",
+      "company": "Jobfern",
+      "location": "Remote",
+      "summary": "We are seeking a detail-oriented and analytical Data Analyst to collect, process, analyze, and interpret data to support business decisions. The ideal candidate will have knowledge of SQL, Excel, Python, and data visualization tools such as Power BI or Tableau.\nThe candidate will work with cross-fun",
+      "link": "https://1812.7s.ct.ws/job/data-analyst-entry-level-2132381d",
+      "postedAt": "2026-12-27T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 10,
+      "matchedSkills": [
+        "sql",
+        "power bi",
+        "excel",
+        "tableau",
+        "python"
+      ]
+    },
     {
       "title": "Data Analyst",
       "company": "SPEEDIT Technologies",
@@ -466,6 +483,20 @@
         "sql",
         "power bi",
         "tableau",
+        "python"
+      ]
+    },
+    {
+      "title": "Data Analyst - Junior Level (Remote)",
+      "company": "Jobfern",
+      "location": "Remote",
+      "summary": "Data Career Starter — From Spreadsheets to SQL, Python, and Dashboards\n\nIf you enjoy working with spreadsheets, reports, patterns, and business questions, a data career may be a natural next step. But to compete for data roles, candidates need to move beyond basic reporting and show technical abilit",
+      "link": "https://1812.7s.ct.ws/job/data-analyst-junior-level-remote-6161fec5",
+      "postedAt": "2026-12-28T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 8,
+      "matchedSkills": [
+        "sql",
         "python"
       ]
     },
@@ -1125,6 +1156,17 @@
       "matchedSkills": [
         "sql"
       ]
+    },
+    {
+      "title": "Data Analyst Intern",
+      "company": "Schoenen DIS LLP",
+      "location": "Nagercoil, IN",
+      "summary": "Data Analyst Intern – Nagercoil Company: Schoenen DIS LLP Start your data analytics journey by working on live projects, analysing business data and transforming information into meaningful insights. Key Responsibilities - Collect, clean and organise data\n\n• Analyse datasets to identify trends and p",
+      "link": "https://bebee.com/in/jobs/data-analyst-intern-schoenen-dis-llp-nagercoil-tamil-nadu--t7xk-1096557012",
+      "postedAt": "2026-12-28T00:00:00.000Z",
+      "source": "naukri",
+      "matchScore": 6,
+      "matchedSkills": []
     },
     {
       "title": "#147305 - Data Analyst - SQL, Snowflake and Dashboard Reporting",
@@ -1905,6 +1947,44 @@
       "matchedSkills": [
         "power bi"
       ]
+    },
+    {
+      "title": "Data Analyst - II",
+      "company": "Jobfern",
+      "location": "Remote",
+      "summary": "3-5 years data analytics experience; strong SQL; cloud data platform (Databricks, Snowflake, BigQuery, Redshift); BI tool (Power BI, Tableau); Excel; communication and collaboration skills.\nKey Responsibilities\n• analyzing product performance\n• writing SQL queries\n• building dashboards\nSkills & Tool",
+      "link": "https://1812.7s.ct.ws/job/data-analyst-ii-18e9f079",
+      "postedAt": "2026-12-31T23:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 5,
+      "matchedSkills": [
+        "sql",
+        "power bi",
+        "excel",
+        "tableau"
+      ]
+    },
+    {
+      "title": "Data Analyst - Remote (Local to AZ only with in-person interview)",
+      "company": "Jobfern",
+      "location": "Remote",
+      "summary": "Title:Data Analyst - Remote (Local to AZ only with in-person interview)\nLocation:RemoteLength:Long term\nRestriction:w2 or c2c\n\nDescription:\n• * Webcam interview.** Initial PO for 12 months; usually projects with this customer goes for 3+ years ***w2 or 1099 or c2c; ``*Remote***\nJob Description\n\nUnde",
+      "link": "https://1812.7s.ct.ws/job/data-analyst-remote-local-to-az-only-with-in-person-interview",
+      "postedAt": "2026-12-27T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 5,
+      "matchedSkills": []
+    },
+    {
+      "title": "[Remote] Data Analyst/Business Intelligence",
+      "company": "Jobfern",
+      "location": "Remote",
+      "summary": "Note: The job is a remote job and is open to candidates in USA. reputed company is seeking a Data Analyst/Business Intelligence to support enterprise business intelligence, data analytics, and reporting initiatives. The role involves transforming raw data into actionable insights through the develop",
+      "link": "https://1812.7s.ct.ws/job/remote-data-analyst-business-intelligence-2",
+      "postedAt": "2026-12-26T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 5,
+      "matchedSkills": []
     },
     {
       "title": "Business Intelligence / Data Analyst",
@@ -3328,6 +3408,17 @@
       "postedAt": "2026-09-03T00:00:00.000Z",
       "source": "naukri",
       "matchScore": 4,
+      "matchedSkills": []
+    },
+    {
+      "title": "Remote Data Storytelling & Insights Analyst",
+      "company": "Metatext",
+      "location": "Remote",
+      "summary": "Diptyque Paris is seeking a remote Data Analyst to uncover patterns, identify opportunities and turn complex data into clear insights that support informed decisions. You will partner with teams to understand their needs, develop accessible reports and dashboards, validate data quality, and present ",
+      "link": "https://www.jobleads.com/us/job/remote-data-storytelling-insights-analyst--lafayette--eb52061120251c8065f683c1ac8163cb8",
+      "postedAt": "2026-12-26T00:00:00.000Z",
+      "source": "indeed",
+      "matchScore": 3,
       "matchedSkills": []
     },
     {
@@ -5088,82 +5179,14 @@
       "matchedSkills": []
     },
     {
-      "title": "Financial Crimes Unit Data & Analytics Tech Consulting Intern - Summer 2027",
-      "company": "PwC",
-      "location": "New York, US",
-      "summary": "Industry/Sector\n\r\nNot Applicable\n\r\nSpecialism\n\r\nData, Analytics & AI\n\r\nManagement Level\n\r\nIntern/Trainee\n\r\nJob Description & Summary\n\r\nThe Opportunity\n\r\nAs a Financial Crimes Unit Data & Analytics Tech Consulting Intern, you will engage in projects that focus on data analysis and business intelligen",
-      "link": "https://www.careerbuilder.com/job-details/financial-crimes-unit-data-analytics-tech-consulting-intern-summer-2027-new-york-ny--47999d65-ec8a-4543-89af-d97aa5376e6c?trk=bingjobs",
-      "postedAt": "2026-09-01T00:00:00.000Z",
+      "title": "Senior Risk Data Analyst",
+      "company": "Jobfern",
+      "location": "Remote",
+      "summary": "job summary:\n\nJob Summary:\n\nReporting to the Risk Reporting Senior Manager for the Enterprise Protect Risk Factory, the candidate will be a member of a high performing team of Technology and Risk professionals utilizing personal experience and knowledge of Business Intelligence expertise. This role ",
+      "link": "https://1812.7s.ct.ws/job/senior-risk-data-analyst-e2417e59",
+      "postedAt": "2026-12-29T00:00:00.000Z",
       "source": "indeed",
-      "matchScore": 2,
-      "matchedSkills": []
-    },
-    {
-      "title": "Digital Assurance & Transparency (Dat) - Data - Intern - Summer 2027",
-      "company": "PwC",
-      "location": "New York, US",
-      "summary": "Industry/Sector\n\r\nNot Applicable\n\r\nSpecialism\n\r\nAssurance\n\r\nManagement Level\n\r\nIntern/Trainee\n\r\nJob Description & Summary\n\r\nThe Opportunity\n\r\nAs a Data Intern, you will engage in supporting teams and participating in projects within our Assurance practice. This role offers you the chance to gain exp",
-      "link": "https://www.careerbuilder.com/job-details/digital-assurance-transparency-dat-data-intern-summer-2027-new-york-ny--530ed5d6-3586-4c6c-b4b4-c0c2117c97e7?trk=bingjobs",
-      "postedAt": "2026-09-01T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 2,
-      "matchedSkills": []
-    },
-    {
-      "title": "Digital Assurance & Transparency (Dat) - Data - Intern - Summer 2027",
-      "company": "PwC",
-      "location": "Boston, US",
-      "summary": "Industry/Sector\n\r\nNot Applicable\n\r\nSpecialism\n\r\nAssurance\n\r\nManagement Level\n\r\nIntern/Trainee\n\r\nJob Description & Summary\n\r\nThe Opportunity\n\r\nAs a Data Intern, you will engage in supporting teams and participating in projects within our Assurance practice. This role offers you the chance to gain exp",
-      "link": "https://www.careerbuilder.com/job-details/digital-assurance-transparency-dat-data-intern-summer-2027-boston-ma--c04c17fb-03b8-444d-94ab-25c374d2dd64?trk=bingjobs",
-      "postedAt": "2026-09-01T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 2,
-      "matchedSkills": []
-    },
-    {
-      "title": "Deals - Diligence Analytics Intern - Summer 2027",
-      "company": "PwC",
-      "location": "Silicon Valley, IN",
-      "summary": "Industry/Sector\n\r\nNot Applicable\n\r\nSpecialism\n\r\nAnalytics\n\r\nManagement Level\n\r\nIntern/Trainee\n\r\nJob Description & Summary\n\r\nThe Opportunity\n\r\nAs a Deals - Diligence Analytics Intern, you will engage in data analysis and support client-facing projects within our Advisory practice. This role offers a ",
-      "link": "https://www.careerbuilder.com/job-details/deals-diligence-analytics-intern-summer-2027-pismo-beach-ca--d8d2a2cc-adf0-4077-b519-33ea8725d81b?trk=bingjobs",
-      "postedAt": "2026-09-01T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 2,
-      "matchedSkills": []
-    },
-    {
-      "title": "Senior BI Analyst - Power BI & Commercial Analytics (Bengaluru)",
-      "company": "TE Connectivity",
-      "location": "Bengaluru, IN",
-      "summary": "Senior BI Analyst - Power BI & Commercial Analytics Posting Start Date: 7/6/26 At TE, you will unleash your potential working with people from diverse backgrounds and industries to create a safer, sustainable and more connected world. Job Description: **Job Overview** **About TE Connectivity & the C",
-      "link": "https://in.jobrapido.com/jobpreview/8944868041494102016?trk=bingjobs",
-      "postedAt": "2026-09-01T00:00:00.000Z",
-      "source": "naukri",
-      "matchScore": 2,
-      "matchedSkills": [
-        "power bi"
-      ]
-    },
-    {
-      "title": "Product Analyst Intern — Financial Markets & AI Tools",
-      "company": "PIMCO",
-      "location": "London, GB",
-      "summary": "PIMCO invites undergraduates to join the 2027 Summer Internship – Product Analyst, EMEA, in its London office. You will be part of the Product Strategy Group, gaining exposure to financial markets, product design, development and distribution, and client communication.\n\r\nThe program includes fundame",
-      "link": "https://uk.jobrapido.com/jobpreview/2682121827693625344?trk=bingjobs",
-      "postedAt": "2026-09-01T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 2,
-      "matchedSkills": []
-    },
-    {
-      "title": "2027 Summer Intern - Technology Analyst, Software Engineering, EMEA",
-      "company": "PIMCO",
-      "location": "London, GB",
-      "summary": "We are a leading global asset management firm with over 3,000 employees across 20 offices in 15 countries; we help millions of investors around the world pursue their financial goals.\n\r\nWe hire critical thinkers. People who thrive in a collaborative culture like ours where we solve real problems whi",
-      "link": "https://uk.jobrapido.com/jobpreview/3485030023394492416?trk=bingjobs",
-      "postedAt": "2026-09-01T00:00:00.000Z",
-      "source": "indeed",
-      "matchScore": 2,
+      "matchScore": 1,
       "matchedSkills": []
     },
     {
@@ -6146,17 +6169,6 @@
       "link": "https://in.jobrapido.com/jobpreview/8185278679782260736?trk=bingjobs",
       "postedAt": "2026-09-02T00:00:00.000Z",
       "source": "naukri",
-      "matchScore": 1,
-      "matchedSkills": []
-    },
-    {
-      "title": "Senior Data Analyst",
-      "company": "SmartLight Analytics",
-      "location": "Plano, US",
-      "summary": "In this role, you will develop analytical insights to identify payment anomalies in client’s healthcare claims data. To be successful in the role, you will have sound knowledge and experience with healthcare analytics, data mining, and building dashboards to deliver insights, as well as demonstratin",
-      "link": "https://www.careerbuilder.com/job-details/senior-data-analyst-plano-tx--4a43ed43-6449-48ba-bba5-b20fa0c98936?trk=bingjobs",
-      "postedAt": "2026-09-01T00:00:00.000Z",
-      "source": "indeed",
       "matchScore": 1,
       "matchedSkills": []
     }
